@@ -523,7 +523,6 @@ list:
   features_en: []
   screenshots: []
 - slug: pluto
-  planned: true
   title: Pluto
   full_name: Pluto StatsApp
   greek: ΠΛΟΥΤΩΝ

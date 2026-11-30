@@ -1,0 +1,39 @@
+# Παρουσίαση του Pluto (iPhone): σύνθεση και γκαλερί. Screenshots από τον προσομοιωτή «Pluto Screens» (iPhone 17 Pro Max,
+# ανοιχτό θέμα, 30/11/2026, έκδοση 1.2.43) με το δείγμα δεδομένων της εφαρμογής (DEBUG, `-demoData -demoScreen … -demoOpen …`,
+# φανταστικά νούμερα και κριτικές, ΠΛΑΝΟ.md §5.7 του StatsApp). Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-11-30/.
+# Μετατροπή σε 780×1694 webp με PIL. src: ελληνικό UI, src_en: αγγλικό UI. Mac: εκκρεμεί.
+
+stage:
+  phone: /assets/screens/pluto/iphone/el/pluto-iphone-01-today.webp
+  phone_en: /assets/screens/pluto/iphone/en/pluto-iphone-01-today.webp
+
+groups:
+  - id: iphone
+    device: phone
+    label_el: iPhone
+    label_en: iPhone
+    shots:
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-01-today.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-01-today.webp
+        el: 'Οι χθεσινές λήψεις και οι εκδόσεις που περιμένουν'
+        en: 'Yesterday’s downloads and the versions waiting'
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-02-apps.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-02-apps.webp
+        el: 'Όλες οι εφαρμογές σου, με λήψεις από την αρχή'
+        en: 'All your apps, with downloads since the start'
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-03-app-detail.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-03-app-detail.webp
+        el: 'Βαθμολογίες ανά χώρα για κάθε εφαρμογή'
+        en: 'Ratings by country for each app'
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-04-reviews.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-04-reviews.webp
+        el: 'Κριτικές από όλες τις εφαρμογές και χώρες'
+        en: 'Reviews from all your apps and countries'
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-05-summary.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-05-summary.webp
+        el: 'Σύνοψη κριτικών'
+        en: 'Review summary'
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-06-advice.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-06-advice.webp
+        el: 'Τι να κάνεις, από τα νούμερά σου'
+        en: 'What to do, from your numbers'
