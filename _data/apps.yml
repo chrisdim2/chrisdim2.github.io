@@ -536,7 +536,6 @@ list:
   og_image: /assets/og/pluto.jpg
   order: 10
   platforms: [iphone, mac]
-  languages: [el]
   has_legal: true
   support_email: pluto@dimakis.app
   appstore_url: ''
@@ -561,21 +560,31 @@ list:
   features_el:
     - Οι χθεσινές νέες λήψεις όλων των εφαρμογών σου, με γράφημα 30 ημερών και σύγκριση με την προηγούμενη περίοδο
     - Λήψεις από την αρχή για κάθε εφαρμογή, από τις ετήσιες και ημερήσιες αναφορές της Apple (όχι ενεργές εγκαταστάσεις)
+    - Χώρες, συσκευές, ενημερώσεις ανά έκδοση, promo codes και προσφορές, από τις στήλες της αναφοράς πωλήσεων
+    - Έσοδα ανά νόμισμα, αγορές ανά προϊόν, συνδρομές και δοκιμές, και τα οριστικά μηνιαία έσοδα της Apple
     - Κριτικές όλων των εφαρμογών, με φίλτρα ανά εφαρμογή, αστέρια και χώρα, και απάντηση μέσα από την εφαρμογή με προεπισκόπηση
-    - Ειδοποίηση όταν έρχεται νέα κριτική
+    - Βαθμολογίες χωρίς κείμενο ανά χώρα, από τη δημόσια σελίδα του App Store
+    - Η κατάσταση κάθε έκδοσης στο App Store και τα builds του TestFlight, με ημέρες ως τη λήξη
+    - Σταθερότητα και απόδοση στο iPhone από τις μετρικές της Apple, και έλεγχος της σελίδας σου στο App Store (γλώσσες, όρια κειμένων, Copyright, URL, screenshots)
+    - 'Ειδοποιήσεις: νέα κριτική, έλεγχος και έγκριση έκδοσης, έτοιμο build, πρώτη λήψη, ημερήσια σύνοψη και μεγάλη πτώση λήψεων'
     - 'Τι να κάνεις: απλοί κανόνες πάνω στα νούμερά σου δείχνουν πτώση λήψεων, κακές κριτικές που περιμένουν και χώρες που ανεβαίνουν'
     - Σύνοψη κριτικών και πρόχειρο απάντησης με AI της Apple, στη συσκευή, όπου υποστηρίζεται
     - Widget στο iPhone με τις χθεσινές λήψεις
-    - Χωρίς λογαριασμό και χωρίς δικούς μας διακομιστές: μιλά μόνο με την Apple και το κλειδί σου μένει στο iCloud Keychain
+    - 'Χωρίς λογαριασμό και χωρίς δικούς μας διακομιστές: μιλά μόνο με την Apple και το κλειδί σου μένει στο iCloud Keychain'
   features_en:
     - Yesterday’s new downloads for all your apps, with a 30-day chart and a comparison with the period before
     - Downloads since the start for each app, from Apple’s yearly and daily reports (not active installs)
+    - Countries, devices, updates by version, promo codes and offers, from the columns of the sales report
+    - Proceeds by currency, purchases by product, subscriptions and trials, and Apple’s final monthly proceeds
     - Reviews of all your apps, filtered by app, stars and country, with replies from the app after a preview
-    - A notification when a new review arrives
+    - Ratings without text by country, from the public App Store page
+    - The state of every App Store version and your TestFlight builds, with the days left before they expire
+    - Stability and performance on iPhone from Apple’s metrics, and a check of your App Store page (languages, text limits, copyright, URLs, screenshots)
+    - 'Notifications: new reviews, a version in review or approved, a build ready, a first download, a daily summary and a big drop in downloads'
     - 'What to do: simple rules over your numbers point out drops in downloads, bad reviews waiting for an answer and countries that are rising'
     - Review summary and reply drafts with Apple’s on-device AI, where supported
     - An iPhone widget with yesterday’s downloads
-    - No account and no servers of ours: it talks only to Apple and your key stays in your iCloud Keychain
+    - 'No account and no servers of ours: it talks only to Apple and your key stays in your iCloud Keychain'
   screenshots: []
 # ECU Data View: εφαρμογή ΧΩΡΙΣ σελίδα στο site (μόνο σελίδα υποστήριξης και νομικά στο /ecu/, 20/11/2026). Κρυφή: planned + noindex + εκτός sitemap.
 # Όταν αποφασιστεί να προωθηθεί: icon, logo, og_image, σελίδες el/en (όπως του Pluto), planned: false, ready: true, appstore_*.
