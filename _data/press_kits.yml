@@ -11,7 +11,7 @@ chronos:
 apollo:
   el:
     file: https://github.com/chrisdim2/chrisdim2.github.io/releases/download/press-kit/apollo-press-kit-el.zip
-    bytes: 75483672
+    bytes: 75502779
     screenshots: 74
   en:
     file: https://github.com/chrisdim2/chrisdim2.github.io/releases/download/press-kit/apollo-press-kit-en.zip
