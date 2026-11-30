@@ -1,6 +1,7 @@
 # Παρουσίαση του Iris (μόνο Mac). Το διαβάζουν τα _layouts/home.html και _layouts/app.html.
 # Οι εικόνες βγαίνουν από το EXIFeditor/Marketing/Screenshots/compose.py (out/site/<γλώσσα>/).
 # src: ελληνικό UI, src_en: αγγλικό UI για την αγγλική σελίδα.
+# Βίντεο (οριζόντιο, device: video-wide): EXIFeditor/Marketing/video, οδηγίες στο Marketing/ΔΙΑΒΑΣΕ_ΜΕ.md.
 
 # demos: διαδραστικά mockups από _includes/demo-<όνομα>.html, μετά τη γκαλερί.
 demos:
@@ -46,3 +47,14 @@ groups:
         src_en: /assets/screens/iris/mac/en/iris-mac-07-inspector.webp
         el: Όλα τα metadata του αρχείου
         en: Every metadata field in the file
+  - id: video
+    device: video-wide
+    label_el: Βίντεο
+    label_en: Video
+    video:
+      src: /assets/video/web/iris-el.mp4
+      src_en: /assets/video/web/iris-en.mp4
+      poster: /assets/screens/iris/video/iris-poster-el.webp
+      poster_en: /assets/screens/iris/video/iris-poster-en.webp
+      el: 'Το Iris σε δράση'
+      en: 'Iris in action'
