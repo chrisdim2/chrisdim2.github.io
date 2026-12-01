@@ -27,6 +27,10 @@ groups:
         src_en: /assets/screens/giortes/iphone/en/giortes-iphone-01-today.webp
         el: 'Όλη η μέρα με μια ματιά'
         en: 'Your whole day at a glance'
+      - src: /assets/screens/giortes/iphone/el/giortes-iphone-07-meaning.webp
+        src_en: /assets/screens/giortes/iphone/en/giortes-iphone-07-meaning.webp
+        el: 'Τι σημαίνει το όνομά σου, ανδρικό και γυναικείο'
+        en: 'What your name means, male and female'
       - src: /assets/screens/giortes/iphone/el/giortes-iphone-02-celebrating.webp
         src_en: /assets/screens/giortes/iphone/en/giortes-iphone-02-celebrating.webp
         el: 'Ποιοι από τις επαφές σου γιορτάζουν σήμερα'

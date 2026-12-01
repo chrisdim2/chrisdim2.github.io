@@ -389,6 +389,7 @@ list:
   status_en: Coming soon
   features_el:
     - 'Εορτολόγιο κάθε μέρας: όλα τα ονόματα που γιορτάζουν και οι άγιοι της ημέρας'
+    - 'Τι σημαίνει το όνομά σου: προέλευση και σημασία για πάνω από 600 ονόματα, με «Ανδρικό | Γυναικείο» (Ιωάννης και Ιωάννα)'
     - Δείχνει ποιοι από τις επαφές σου γιορτάζουν σήμερα, με κουμπί για να τους πάρεις τηλέφωνο
     - Γενέθλια επαφών, με ηλικία και ζώδιο, πρώτα οι πιο κοντινοί
     - Ειδοποίηση «Σήμερα γιορτάζουν» για γιορτές και για γενέθλια, με ώρα της επιλογής σου και δεύτερη υπενθύμιση
@@ -402,6 +403,7 @@ list:
     - Δωρεάν, χωρίς αγορές
   features_en:
     - 'A name day calendar for every day: all the names celebrated and the saints of the day'
+    - 'What your name means: origin and meaning for over 600 names, with a male and female switch (Ioannis and Ioanna)'
     - Shows which of your contacts celebrate today, with a button to call them
     - Contacts’ birthdays, with age and zodiac sign, the nearest first
     - A “name days today” notification for name days and for birthdays, at a time you choose, with an optional second reminder
