@@ -1,9 +1,10 @@
-# Παρουσίαση του Pluto (iPhone): σύνθεση και γκαλερί. Screenshots από τον προσομοιωτή «Pluto Screens» (iPhone 17 Pro Max,
-# ανοιχτό θέμα, μπάρα Morpheus με αδιαφάνεια 0%, 1/12/2026, έκδοση 1.2.44) με το δείγμα δεδομένων της εφαρμογής (DEBUG, `-demoData -demoScreen … -demoOpen … -tabBarStyle morpheus -tabBarOpacity 0`,
-# φανταστικά νούμερα και κριτικές, ΠΛΑΝΟ.md §5.7 του StatsApp). Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-12-01/.
-# Μετατροπή σε 780×1694 webp με PIL. src: ελληνικό UI, src_en: αγγλικό UI.
-# Mac (1/12/2026, έκδοση 1.2.47): πραγματικό παράθυρο 1180×760 με το ίδιο δείγμα δεδομένων, σε φόντο 2880×1800 και webp
-# 2000×1250, με το StatsApp/scripts/mac-screenshots.sh. Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-12-01-mac/.
+# Παρουσίαση του Pluto (iPhone και Mac): σύνθεση και γκαλερί. Δείγμα δεδομένων της εφαρμογής (DEBUG, `-demoData`,
+# φανταστικά νούμερα και κριτικές, ΠΛΑΝΟ.md §5.7 του StatsApp), έκδοση 1.2.48, 1/12/2026, με τα εικονίδια των εφαρμογών.
+# iPhone: προσομοιωτής «Pluto Screens» (iPhone 17 Pro Max), ανοιχτό θέμα, μπάρα Morpheus με αδιαφάνεια 0%, webp 780×1694,
+#   με το StatsApp/scripts/iphone-screenshots.sh. Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-12-01-iphone/.
+# Mac: πραγματικό παράθυρο 1180×760 με τη σκούρα πλαϊνή στήλη, webp 2000×1250 (μόνο το παράθυρο, 16:10), με το
+#   StatsApp/scripts/mac-screenshots.sh. Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-12-01-mac/.
+# src: ελληνικό UI, src_en: αγγλικό UI.
 
 stage:
   wide: /assets/screens/pluto/mac/el/pluto-mac-01-today.webp
@@ -21,24 +22,28 @@ groups:
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-01-today.webp
         el: 'Γράφημα λήψεων 7, 30, 90 ημερών ή ενός έτους'
         en: 'Download chart for 7, 30 or 90 days or one year'
-      - src: /assets/screens/pluto/iphone/el/pluto-iphone-02-apps.webp
-        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-02-apps.webp
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-02-countries.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-02-countries.webp
+        el: 'Χώρες και συσκευές σε γράφημα πίτας'
+        en: 'Countries and devices in a donut chart'
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-03-apps.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-03-apps.webp
         el: 'Όλες οι εφαρμογές σου, με λήψεις από την αρχή'
         en: 'All your apps, with downloads since the start'
-      - src: /assets/screens/pluto/iphone/el/pluto-iphone-03-app-detail.webp
-        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-03-app-detail.webp
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-04-app-detail.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-04-app-detail.webp
         el: 'Κάθε εφαρμογή με το γράφημά της και βαθμολογίες ανά χώρα'
         en: 'Each app with its own chart and ratings by country'
-      - src: /assets/screens/pluto/iphone/el/pluto-iphone-04-reviews.webp
-        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-04-reviews.webp
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-05-reviews.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-05-reviews.webp
         el: 'Κριτικές από όλες τις εφαρμογές και χώρες'
         en: 'Reviews from all your apps and countries'
-      - src: /assets/screens/pluto/iphone/el/pluto-iphone-05-summary.webp
-        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-05-summary.webp
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-06-summary.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-06-summary.webp
         el: 'Σύνοψη κριτικών'
         en: 'Review summary'
-      - src: /assets/screens/pluto/iphone/el/pluto-iphone-06-advice.webp
-        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-06-advice.webp
+      - src: /assets/screens/pluto/iphone/el/pluto-iphone-07-advice.webp
+        src_en: /assets/screens/pluto/iphone/en/pluto-iphone-07-advice.webp
         el: 'Τι να κάνεις, από τα νούμερά σου'
         en: 'What to do, from your numbers'
   - id: mac
@@ -50,19 +55,23 @@ groups:
         src_en: /assets/screens/pluto/mac/en/pluto-mac-01-today.webp
         el: 'Οι λήψεις σε γράφημα και οι εκδόσεις που περιμένουν'
         en: 'Downloads on a chart and the versions waiting'
-      - src: /assets/screens/pluto/mac/el/pluto-mac-02-apps.webp
-        src_en: /assets/screens/pluto/mac/en/pluto-mac-02-apps.webp
+      - src: /assets/screens/pluto/mac/el/pluto-mac-02-countries.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-02-countries.webp
+        el: 'Χώρες και συσκευές σε γράφημα πίτας'
+        en: 'Countries and devices in a donut chart'
+      - src: /assets/screens/pluto/mac/el/pluto-mac-03-apps.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-03-apps.webp
         el: 'Όλες οι εφαρμογές σου σε μια ματιά'
         en: 'All your apps at a glance'
-      - src: /assets/screens/pluto/mac/el/pluto-mac-03-app-detail.webp
-        src_en: /assets/screens/pluto/mac/en/pluto-mac-03-app-detail.webp
+      - src: /assets/screens/pluto/mac/el/pluto-mac-04-app-detail.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-04-app-detail.webp
         el: 'Κάθε εφαρμογή με το γράφημά της και βαθμολογίες ανά χώρα'
         en: 'Each app with its own chart and ratings by country'
-      - src: /assets/screens/pluto/mac/el/pluto-mac-04-reviews.webp
-        src_en: /assets/screens/pluto/mac/en/pluto-mac-04-reviews.webp
+      - src: /assets/screens/pluto/mac/el/pluto-mac-05-reviews.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-05-reviews.webp
         el: 'Κριτικές από όλες τις εφαρμογές και χώρες'
         en: 'Reviews from all your apps and countries'
-      - src: /assets/screens/pluto/mac/el/pluto-mac-05-advice.webp
-        src_en: /assets/screens/pluto/mac/en/pluto-mac-05-advice.webp
+      - src: /assets/screens/pluto/mac/el/pluto-mac-06-advice.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-06-advice.webp
         el: 'Τι να κάνεις, από τα νούμερά σου'
         en: 'What to do, from your numbers'
