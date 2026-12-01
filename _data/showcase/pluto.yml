@@ -1,9 +1,13 @@
 # Παρουσίαση του Pluto (iPhone): σύνθεση και γκαλερί. Screenshots από τον προσομοιωτή «Pluto Screens» (iPhone 17 Pro Max,
 # ανοιχτό θέμα, μπάρα Morpheus με αδιαφάνεια 0%, 1/12/2026, έκδοση 1.2.44) με το δείγμα δεδομένων της εφαρμογής (DEBUG, `-demoData -demoScreen … -demoOpen … -tabBarStyle morpheus -tabBarOpacity 0`,
 # φανταστικά νούμερα και κριτικές, ΠΛΑΝΟ.md §5.7 του StatsApp). Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-12-01/.
-# Μετατροπή σε 780×1694 webp με PIL. src: ελληνικό UI, src_en: αγγλικό UI. Mac: εκκρεμεί.
+# Μετατροπή σε 780×1694 webp με PIL. src: ελληνικό UI, src_en: αγγλικό UI.
+# Mac (1/12/2026, έκδοση 1.2.47): πραγματικό παράθυρο 1180×760 με το ίδιο δείγμα δεδομένων, σε φόντο 2880×1800 και webp
+# 2000×1250, με το StatsApp/scripts/mac-screenshots.sh. Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-12-01-mac/.
 
 stage:
+  wide: /assets/screens/pluto/mac/el/pluto-mac-01-today.webp
+  wide_en: /assets/screens/pluto/mac/en/pluto-mac-01-today.webp
   phone: /assets/screens/pluto/iphone/el/pluto-iphone-01-today.webp
   phone_en: /assets/screens/pluto/iphone/en/pluto-iphone-01-today.webp
 
@@ -16,7 +20,7 @@ groups:
       - src: /assets/screens/pluto/iphone/el/pluto-iphone-01-today.webp
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-01-today.webp
         el: 'Γράφημα λήψεων 7, 30, 90 ημερών ή ενός έτους'
-        en: 'Yesterday’s downloads and the versions waiting'
+        en: 'Download chart for 7, 30 or 90 days or one year'
       - src: /assets/screens/pluto/iphone/el/pluto-iphone-02-apps.webp
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-02-apps.webp
         el: 'Όλες οι εφαρμογές σου, με λήψεις από την αρχή'
@@ -35,5 +39,30 @@ groups:
         en: 'Review summary'
       - src: /assets/screens/pluto/iphone/el/pluto-iphone-06-advice.webp
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-06-advice.webp
+        el: 'Τι να κάνεις, από τα νούμερά σου'
+        en: 'What to do, from your numbers'
+  - id: mac
+    device: wide
+    label_el: Mac
+    label_en: Mac
+    shots:
+      - src: /assets/screens/pluto/mac/el/pluto-mac-01-today.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-01-today.webp
+        el: 'Οι λήψεις σε γράφημα και οι εκδόσεις που περιμένουν'
+        en: 'Downloads on a chart and the versions waiting'
+      - src: /assets/screens/pluto/mac/el/pluto-mac-02-apps.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-02-apps.webp
+        el: 'Όλες οι εφαρμογές σου σε μια ματιά'
+        en: 'All your apps at a glance'
+      - src: /assets/screens/pluto/mac/el/pluto-mac-03-app-detail.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-03-app-detail.webp
+        el: 'Κάθε εφαρμογή με το γράφημά της και βαθμολογίες ανά χώρα'
+        en: 'Each app with its own chart and ratings by country'
+      - src: /assets/screens/pluto/mac/el/pluto-mac-04-reviews.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-04-reviews.webp
+        el: 'Κριτικές από όλες τις εφαρμογές και χώρες'
+        en: 'Reviews from all your apps and countries'
+      - src: /assets/screens/pluto/mac/el/pluto-mac-05-advice.webp
+        src_en: /assets/screens/pluto/mac/en/pluto-mac-05-advice.webp
         el: 'Τι να κάνεις, από τα νούμερά σου'
         en: 'What to do, from your numbers'

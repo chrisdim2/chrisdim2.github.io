@@ -557,7 +557,8 @@ list:
   status_el: Έρχεται σύντομα
   status_en: Coming soon
   features_el:
-    - Οι χθεσινές νέες λήψεις όλων των εφαρμογών σου, με γράφημα 30 ημερών και σύγκριση με την προηγούμενη περίοδο
+    - Οι χθεσινές νέες λήψεις όλων των εφαρμογών σου, με γράφημα 7, 30, 90 ημερών ή ενός έτους και σύγκριση με την προηγούμενη περίοδο
+    - Χώρες και συσκευές σε γράφημα πίτας, για όλες τις εφαρμογές και για καθεμία
     - Λήψεις από την αρχή για κάθε εφαρμογή, από τις ετήσιες και ημερήσιες αναφορές της Apple (όχι ενεργές εγκαταστάσεις)
     - Χώρες, συσκευές, ενημερώσεις ανά έκδοση, promo codes και προσφορές, από τις στήλες της αναφοράς πωλήσεων
     - Έσοδα ανά νόμισμα, αγορές ανά προϊόν, συνδρομές και δοκιμές, και τα οριστικά μηνιαία έσοδα της Apple
@@ -569,9 +570,11 @@ list:
     - 'Τι να κάνεις: απλοί κανόνες πάνω στα νούμερά σου δείχνουν πτώση λήψεων, κακές κριτικές που περιμένουν και χώρες που ανεβαίνουν'
     - Σύνοψη κριτικών και πρόχειρο απάντησης με AI της Apple, στη συσκευή, όπου υποστηρίζεται
     - Widget στο iPhone με τις χθεσινές λήψεις
+    - Τα στοιχεία μένουν για πάντα, ακόμα κι όταν η Apple σβήσει τις παλιές αναφορές, και συγχρονίζονται μέσω του iCloud σου ανάμεσα σε iPhone και Mac
     - 'Χωρίς λογαριασμό και χωρίς δικούς μας διακομιστές: μιλά μόνο με την Apple και το κλειδί σου μένει στο iCloud Keychain'
   features_en:
-    - Yesterday’s new downloads for all your apps, with a 30-day chart and a comparison with the period before
+    - Yesterday’s new downloads for all your apps, with a 7, 30 or 90-day or one-year chart and a comparison with the period before
+    - Countries and devices in a donut chart, for all your apps and for each one
     - Downloads since the start for each app, from Apple’s yearly and daily reports (not active installs)
     - Countries, devices, updates by version, promo codes and offers, from the columns of the sales report
     - Proceeds by currency, purchases by product, subscriptions and trials, and Apple’s final monthly proceeds
@@ -583,6 +586,7 @@ list:
     - 'What to do: simple rules over your numbers point out drops in downloads, bad reviews waiting for an answer and countries that are rising'
     - Review summary and reply drafts with Apple’s on-device AI, where supported
     - An iPhone widget with yesterday’s downloads
+    - Your data is kept for good, even after Apple deletes its old reports, and syncs through your iCloud between iPhone and Mac
     - 'No account and no servers of ours: it talks only to Apple and your key stays in your iCloud Keychain'
   screenshots: []
 # ECU Data View: εφαρμογή ΧΩΡΙΣ σελίδα στο site (μόνο σελίδα υποστήριξης και νομικά στο /ecu/, 20/11/2026). Κρυφή: planned + noindex + εκτός sitemap.
