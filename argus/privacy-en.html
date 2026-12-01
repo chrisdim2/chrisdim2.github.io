@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="updated">App: Argus · Last updated: November 5, 2026</p>
+<p class="updated">App: Argus · Last updated: December 1, 2026</p>
 
 <div class="box">
 <strong>In short:</strong> Argus has no accounts, collects no usage analytics and shows no ads. It has no servers of its own, except one tiny sign-in helper that is used only if you connect Box (section 3).
@@ -35,9 +35,11 @@ Contact: <a href="mailto:argus@dimakis.app">argus@dimakis.app</a>
   <li><strong>Documents</strong>: pages, PDFs, the text read from them, folders and tags are stored on the device, inside the app. They are never sent anywhere.</li>
   <li><strong>Text recognition (OCR)</strong>: happens on the device, with Tesseract and with Apple’s text recognition. No text or image is sent to a server.</li>
   <li><strong>Translation</strong>: happens on the device with Apple’s system translation. The first time for a language, iOS may ask you to download that language from Apple.</li>
-  <li><strong>Face ID / Touch ID</strong>: for locked folders. iOS performs the authentication; the app only learns whether it succeeded. We have no access to biometric data.</li>
+  <li><strong>Face ID / Touch ID</strong>: for locked folders, and for locking the whole app if you turn that on in Settings. iOS performs the authentication; the app only learns whether it succeeded. We have no access to biometric data.</li>
   <li><strong>PDF password</strong>: the password you lock a PDF with is used only for that file and is not stored anywhere.</li>
   <li><strong>Settings</strong>: your choices, your signatures and the page sizes you create are stored only on the device.</li>
+  <li><strong>Local network (Wi-Fi Drive, optional)</strong>: only when you turn it on in Settings, the app becomes a small server on your Wi-Fi so you can download your documents as PDFs from a browser on the same network. For this it asks for the “Local Network” permission and appears on the network under its name (Bonjour). Signing in needs a six-digit code shown only on your device; nothing can be changed, uploaded or deleted from the browser, and the Trash and locked folders are not shown. Nothing passes through the internet or through us.</li>
+  <li><strong>Purchases</strong>: the trial and purchases go through Apple’s App Store. The app only reads from Apple what you have bought, to unlock features; we see no payment or account details.</li>
   <li><strong>Sharing and printing</strong>: happen only when you ask, through the system. The app or recipient you choose (e.g. Mail, Messages, a cloud service) has its own policy.</li>
 </ul>
 
@@ -56,6 +58,7 @@ the requests are plain and carry no information about you or your documents:
   <li><strong>WebDAV (optional)</strong>: only if you choose, in Settings → Cloud, to connect your own WebDAV server (for example Nextcloud, ownCloud or a NAS), the documents of the folder you pick are uploaded to that server and synced with your other devices. The app connects only to the address you type, and only over HTTPS (it refuses plain http). Your username and password are sent only to that server, as HTTP Basic authentication over the encrypted connection; the app keeps the password only in your device’s Keychain and deletes it when you remove the last cloud that uses it. We recommend an “app password” if your server offers one. The developer receives nothing. Your server’s operator has their own privacy policy. What is uploaded stays on your server until you delete it there.</li>
   <li><strong>OCR languages</strong>: if you download another language in Settings, its file comes from GitHub (raw.githubusercontent.com, the tesseract-ocr project). As the server, GitHub sees your IP address.</li>
   <li><strong>Our apps</strong>: the list of our apps, with names, icons and links, is downloaded from our website (dimakis.app, hosted on GitHub Pages) when you open that page.</li>
+  <li><strong>New version</strong>: when the app opens, and at most once every 6 hours, it asks Apple’s App Store (itunes.apple.com) for its latest version, sending only its identifier (app.dimakis.ScannerApp) and the device’s country, for the right store. If a newer one exists, you see a card with “Update” and “Not Now”; updating is never required. Apple sees your IP address, as with any visit to the App Store (<a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>).</li>
   <li><strong>Privacy Policy and Terms of Use</strong>: open from dimakis.app in a Safari window inside the app.</li>
   <li><strong>Contact</strong>: opens your mail app with a message to us. At its end it includes support details (app version, device model, iOS version, language, region, time zone and OCR languages), which you can see and delete before sending. Nothing is sent unless you tap “Send” yourself.</li>
 </ul>
@@ -71,7 +74,7 @@ the requests are plain and carry no information about you or your documents:
 <h2>5. Your rights</h2>
 <p>
 Since we hold no personal data about you, there is nothing for us to correct or delete on our side. You delete your
-documents inside the app; deleting the app deletes all of them. You can revoke any permission (Camera, Photos, Face ID)
+documents inside the app; deleting the app deletes all of them. You can revoke any permission (Camera, Photos, Face ID, Local Network)
 in the Settings of your iPhone or iPad. You have the right to lodge a complaint with the Hellenic Data Protection
 Authority (<a href="https://www.dpa.gr">dpa.gr</a>) or the authority of your country.
 </p>
