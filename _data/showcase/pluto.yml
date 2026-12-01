@@ -1,6 +1,6 @@
 # Παρουσίαση του Pluto (iPhone): σύνθεση και γκαλερί. Screenshots από τον προσομοιωτή «Pluto Screens» (iPhone 17 Pro Max,
-# ανοιχτό θέμα, 30/11/2026, έκδοση 1.2.43) με το δείγμα δεδομένων της εφαρμογής (DEBUG, `-demoData -demoScreen … -demoOpen …`,
-# φανταστικά νούμερα και κριτικές, ΠΛΑΝΟ.md §5.7 του StatsApp). Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-11-30/.
+# ανοιχτό θέμα, μπάρα Morpheus με αδιαφάνεια 0%, 1/12/2026, έκδοση 1.2.44) με το δείγμα δεδομένων της εφαρμογής (DEBUG, `-demoData -demoScreen … -demoOpen … -tabBarStyle morpheus -tabBarOpacity 0`,
+# φανταστικά νούμερα και κριτικές, ΠΛΑΝΟ.md §5.7 του StatsApp). Ωμές εικόνες: ~/Library/Caches/dimakis-screenshots/pluto/2026-12-01/.
 # Μετατροπή σε 780×1694 webp με PIL. src: ελληνικό UI, src_en: αγγλικό UI. Mac: εκκρεμεί.
 
 stage:
@@ -15,7 +15,7 @@ groups:
     shots:
       - src: /assets/screens/pluto/iphone/el/pluto-iphone-01-today.webp
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-01-today.webp
-        el: 'Οι χθεσινές λήψεις και οι εκδόσεις που περιμένουν'
+        el: 'Γράφημα λήψεων 7, 30, 90 ημερών ή ενός έτους'
         en: 'Yesterday’s downloads and the versions waiting'
       - src: /assets/screens/pluto/iphone/el/pluto-iphone-02-apps.webp
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-02-apps.webp
@@ -23,8 +23,8 @@ groups:
         en: 'All your apps, with downloads since the start'
       - src: /assets/screens/pluto/iphone/el/pluto-iphone-03-app-detail.webp
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-03-app-detail.webp
-        el: 'Βαθμολογίες ανά χώρα για κάθε εφαρμογή'
-        en: 'Ratings by country for each app'
+        el: 'Κάθε εφαρμογή με το γράφημά της και βαθμολογίες ανά χώρα'
+        en: 'Each app with its own chart and ratings by country'
       - src: /assets/screens/pluto/iphone/el/pluto-iphone-04-reviews.webp
         src_en: /assets/screens/pluto/iphone/en/pluto-iphone-04-reviews.webp
         el: 'Κριτικές από όλες τις εφαρμογές και χώρες'
