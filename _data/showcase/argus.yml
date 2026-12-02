@@ -1,0 +1,73 @@
+# Παρουσίαση του Argus (iPhone και iPad): σύνθεση συσκευών και γκαλερί ανά συσκευή.
+# Οι εικόνες βγαίνουν από το ScannerApp/Marketing (screenshots/<γλώσσα>/plain και ipad-landscape/plain, οδηγίες στο ΔΙΑΒΑΣΕ_ΜΕ.md εκεί),
+# με φανταστικά έγγραφα. iPhone 780×1694, iPad οριζόντιο 1600×1200 webp. src: ελληνικό UI, src_en: αγγλικό. Λείπουν βίντεο και mockups (9.16).
+
+stage:
+  ipad: /assets/screens/argus/ipad/el/argus-ipad-01-folders.webp
+  ipad_en: /assets/screens/argus/ipad/en/argus-ipad-01-folders.webp
+  phone: /assets/screens/argus/iphone/el/argus-iphone-04-folders.webp
+  phone_en: /assets/screens/argus/iphone/en/argus-iphone-04-folders.webp
+
+groups:
+  - id: iphone
+    device: phone
+    label_el: iPhone
+    label_en: iPhone
+    shots:
+      - src: /assets/screens/argus/iphone/el/argus-iphone-01-crop.webp
+        src_en: /assets/screens/argus/iphone/en/argus-iphone-01-crop.webp
+        el: 'Φωτογραφίζεις και βρίσκει τις άκρες'
+        en: 'Snap a page and it finds the edges'
+      - src: /assets/screens/argus/iphone/el/argus-iphone-02-search.webp
+        src_en: /assets/screens/argus/iphone/en/argus-iphone-02-search.webp
+        el: 'Αναζήτηση μέσα στο κείμενο κάθε εγγράφου'
+        en: 'Search inside the text of every document'
+      - src: /assets/screens/argus/iphone/el/argus-iphone-03-sign.webp
+        src_en: /assets/screens/argus/iphone/en/argus-iphone-03-sign.webp
+        el: 'Υπογραφή πάνω στη σελίδα, χωρίς εκτύπωση'
+        en: 'Sign on the page, without printing'
+      - src: /assets/screens/argus/iphone/el/argus-iphone-04-folders.webp
+        src_en: /assets/screens/argus/iphone/en/argus-iphone-04-folders.webp
+        el: 'Κάθε έγγραφο στον φάκελό του'
+        en: 'Every document in its folder'
+      - src: /assets/screens/argus/iphone/el/argus-iphone-05-tools.webp
+        src_en: /assets/screens/argus/iphone/en/argus-iphone-05-tools.webp
+        el: 'Όλα τα εργαλεία για κάθε σελίδα'
+        en: 'All the tools for every page'
+      - src: /assets/screens/argus/iphone/el/argus-iphone-06-share.webp
+        src_en: /assets/screens/argus/iphone/en/argus-iphone-06-share.webp
+        el: 'Κοινή χρήση ως PDF, εικόνα ή κείμενο'
+        en: 'Share as PDF, image or text'
+      - src: /assets/screens/argus/iphone/el/argus-iphone-07-library.webp
+        src_en: /assets/screens/argus/iphone/en/argus-iphone-07-library.webp
+        el: 'Ετικέτες και έτοιμα φίλτρα'
+        en: 'Tags and ready-made filters'
+  - id: ipad
+    device: wide
+    label_el: iPad
+    label_en: iPad
+    shots:
+      - src: /assets/screens/argus/ipad/el/argus-ipad-01-folders.webp
+        src_en: /assets/screens/argus/ipad/en/argus-ipad-01-folders.webp
+        el: 'Φάκελοι και έγγραφα σε μεγάλη οθόνη'
+        en: 'Folders and documents on a big screen'
+      - src: /assets/screens/argus/ipad/el/argus-ipad-02-crop.webp
+        src_en: /assets/screens/argus/ipad/en/argus-ipad-02-crop.webp
+        el: 'Φωτογραφίζεις και βρίσκει τις άκρες'
+        en: 'Snap a page and it finds the edges'
+      - src: /assets/screens/argus/ipad/el/argus-ipad-03-search.webp
+        src_en: /assets/screens/argus/ipad/en/argus-ipad-03-search.webp
+        el: 'Αναζήτηση μέσα στο κείμενο κάθε εγγράφου'
+        en: 'Search inside the text of every document'
+      - src: /assets/screens/argus/ipad/el/argus-ipad-04-sign.webp
+        src_en: /assets/screens/argus/ipad/en/argus-ipad-04-sign.webp
+        el: 'Υπογραφή πάνω στη σελίδα, χωρίς εκτύπωση'
+        en: 'Sign on the page, without printing'
+      - src: /assets/screens/argus/ipad/el/argus-ipad-05-tools.webp
+        src_en: /assets/screens/argus/ipad/en/argus-ipad-05-tools.webp
+        el: 'Όλα τα εργαλεία για κάθε σελίδα'
+        en: 'All the tools for every page'
+      - src: /assets/screens/argus/ipad/el/argus-ipad-06-share.webp
+        src_en: /assets/screens/argus/ipad/en/argus-ipad-06-share.webp
+        el: 'Κοινή χρήση ως PDF, εικόνα ή κείμενο'
+        en: 'Share as PDF, image or text'
