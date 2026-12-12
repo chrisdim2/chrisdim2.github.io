@@ -16,6 +16,7 @@ el:
   fact_languages: Γλώσσες
   fact_price: Τιμή
   fact_price_tba: Θα ανακοινωθεί
+  fact_price_free: Δωρεάν
   fact_release: Κυκλοφορία
   fact_website: Σελίδα
   fact_appstore: App Store
@@ -55,6 +56,7 @@ en:
   fact_languages: Languages
   fact_price: Price
   fact_price_tba: To be announced
+  fact_price_free: Free
   fact_release: Release
   fact_website: Website
   fact_appstore: App Store
