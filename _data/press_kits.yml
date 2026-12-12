@@ -29,9 +29,9 @@ iris:
 giortes:
   el:
     file: https://github.com/chrisdim2/chrisdim2.github.io/releases/download/press-kit/giortes-press-kit-el.zip
-    bytes: 13181255
-    screenshots: 31
+    bytes: 14038956
+    screenshots: 33
   en:
     file: https://github.com/chrisdim2/chrisdim2.github.io/releases/download/press-kit/giortes-press-kit-en.zip
-    bytes: 13183297
-    screenshots: 31
+    bytes: 14005742
+    screenshots: 33

@@ -102,7 +102,13 @@ built = []
 
 def readme(app, name, owner, langs, press_email)
   platforms = app["platforms"].map { |p| DEVICE[p] }.join(", ")
-  price = ->(l) { app["price"].to_s.empty? ? (l == "el" ? "Θα ανακοινωθεί" : "To be announced") : "#{app['price']} €" }
+  price = lambda do |l|
+    p = app["price"].to_s
+    if p.empty? then l == "el" ? "Θα ανακοινωθεί" : "To be announced"
+    elsif p == "0" then l == "el" ? "Δωρεάν" : "Free" # όπως η σελίδα Press (fact_price_free)
+    else "#{p} €"
+    end
+  end
   store = app["appstore_url"].to_s.empty? && !app["appstore_id"].to_s.empty? ? "https://apps.apple.com/app/id#{app['appstore_id']}" : app["appstore_url"].to_s
   store_line = store.empty? ? "" : "App Store: #{store}\n"
   <<~TXT
