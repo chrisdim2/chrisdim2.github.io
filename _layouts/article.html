@@ -28,4 +28,6 @@ layout: default
   </aside>
   {% endif %}
 </article>
-{% include notify.html app=app %}
+{% comment %}Η φόρμα «Ειδοποίησέ με» φεύγει μόλις η εφαρμογή βγει στο App Store (appstore_id ή appstore_url), όπως στη σελίδα της.{% endcomment %}
+{% assign released = false %}{% if app != "" %}{% if app.appstore_id and app.appstore_id != "" %}{% assign released = true %}{% endif %}{% if app.appstore_url and app.appstore_url != "" %}{% assign released = true %}{% endif %}{% endif %}
+{% unless released %}{% include notify.html app=app %}{% endunless %}
