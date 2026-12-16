@@ -2,7 +2,7 @@
 # appstore_id: ο αριθμός της εφαρμογής στο App Store (π.χ. 6740000000)· ενεργοποιεί το Smart App Banner στο Safari.
 # price: τιμή σε ευρώ (π.χ. '4.99' ή '0')· μπαίνει στο JSON-LD μόνο όταν δεν είναι κενή.
 # ready: true = η εφαρμογή είναι έτοιμη (εμφανίζεται στο Press Kit).
-# languages: προαιρετική λίστα κωδικών γλωσσών (π.χ. [el, en]) όταν η εφαρμογή δεν έχει και τις 32 (Ευαγγέλιο 1.3)· κενό = όλες οι γλώσσες του _data/languages.yml.
+# languages: προαιρετική λίστα κωδικών γλωσσών (π.χ. [el, en]) όταν η εφαρμογή δεν έχει ακριβώς τις 32 (Ευαγγέλιο 1.3)· κενό = όλες οι γλώσσες του _data/languages.yml χωρίς τις `extra`.
 # god_el/en: ενότητα «Η μορφή πίσω από το όνομα» (3 με 4 προτάσεις με δικά μας λόγια)· god_wiki_el/en: σύνδεσμος «Περισσότερα». Οι εφαρμογές της οικογένειας Chronos χωρίς god_* παραπέμπουν στη σελίδα του Chronos.
 # full_name: το πλήρες όνομα (όπως στο App Store)· μπαίνει στον τίτλο της σελίδας, στο JSON-LD και στο Press Kit.
 # description_el/en: meta description της σελίδας και σύντομη περιγραφή στο Press Kit.
@@ -357,7 +357,7 @@ list:
   og_image: /assets/og/giortes.jpg
   order: 2
   platforms: [iphone, ipad]
-  languages: [el, en]
+  languages: [el, en, ar, ca, cs, da, de, es, fr, he, hr, hu, id, it, ja, ko, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sv, th, tr, uk, vi, zh-Hans, zh-Hant, sr, bg, lv, lt, et]
   has_legal: true
   support_email: giortes@dimakis.app
   appstore_url: ''
@@ -365,20 +365,24 @@ list:
   price: '0'
   ready: true
   schema_category: LifestyleApplication
-  description_el: 'Chronos Γιορτές: εορτολόγιο, επαφές που γιορτάζουν, γενέθλια και αργίες για iPhone και iPad, δωρεάν στο App Store, από το dimakis.'
-  description_en: 'Chronos Name Days: a name day calendar with contacts’ birthdays and holidays for Greece and Cyprus on iPhone and iPad, free on the App Store, by dimakis.'
+  description_el: 'Chronos Γιορτές: εορτολόγιο 24 χωρών, επαφές που γιορτάζουν, γενέθλια, αργίες και τι σημαίνει το όνομά σου, για iPhone και iPad, δωρεάν στο App Store, από το dimakis.'
+  description_en: 'Chronos Name Days: name days of 24 countries, contacts’ birthdays, holidays and what your name means, on iPhone and iPad, free on the App Store, by dimakis.'
   press_long_el: |
-    Το Chronos Γιορτές είναι ένα εορτολόγιο για iPhone και iPad, φτιαγμένο για την Ελλάδα και την Κύπρο. Δείχνει για κάθε μέρα τους αγίους και τα ονόματα που γιορτάζουν, και ποιες από τις επαφές σου γιορτάζουν σήμερα, με κουμπί για να τους πάρεις τηλέφωνο.
+    Το Chronos Γιορτές είναι ένα εορτολόγιο για iPhone και iPad. Δείχνει για κάθε μέρα τους αγίους και τα ονόματα που γιορτάζουν, και ποιες από τις επαφές σου γιορτάζουν σήμερα, με κουμπί για να τους πάρεις τηλέφωνο ή να τους στείλεις ευχή.
 
-    Βλέπει τα γενέθλια των επαφών σου με ηλικία και ζώδιο, πρώτα τα πιο κοντινά, και σε ειδοποιεί «Σήμερα γιορτάζουν» για γιορτές και γενέθλια, με ώρα της επιλογής σου. Έχει «Σαν σήμερα» με ιστορικά γεγονότα, φάση σελήνης, αργίες Ελλάδας και Κύπρου με υπολογισμό του Πάσχα, παγκόσμιες ημέρες του ΟΗΕ και της UNESCO, και αναζήτηση: γράφεις ένα όνομα και βλέπεις πότε γιορτάζει.
+    Φτιάχτηκε για την Ελλάδα και την Κύπρο και έχει πια τα εορτολόγια και τις αργίες 24 χωρών, σε 37 γλώσσες, για φίλους και επαφές από όλη την Ευρώπη. Λέει τι σημαίνει κάθε όνομα, και για τα αρχαία ονόματα ποια ή ποιος ήταν στον μύθο ή στην ιστορία.
 
-    Οι επαφές μένουν στη συσκευή σου. Η εφαρμογή είναι δωρεάν, χωρίς αγορές, και είναι μέλος της οικογένειας Chronos.
+    Βλέπει τα γενέθλια των επαφών σου με ηλικία και ζώδιο και σε ειδοποιεί «Σήμερα γιορτάζουν», και από πριν αν θέλεις. Έχει widget για την αρχική οθόνη και την οθόνη κλειδώματος, μηνιαία προβολή, τις δικές σου γιορτές και αγαπημένα ονόματα, «Σαν σήμερα», φάση σελήνης, υπολογισμό του Πάσχα, παγκόσμιες ημέρες και Siri.
+
+    Οι επαφές μένουν στη συσκευή σου και η εφαρμογή δουλεύει χωρίς δίκτυο. Είναι δωρεάν, χωρίς αγορές, και είναι μέλος της οικογένειας Chronos.
   press_long_en: |
-    Chronos Name Days is a name day calendar for iPhone and iPad, made for Greece and Cyprus. For every day it shows the saints and the names that are celebrated, and which of your contacts celebrate today, with a button to call them.
+    Chronos Name Days is a name day calendar for iPhone and iPad. For every day it shows the saints and the names that are celebrated, and which of your contacts celebrate today, with a button to call them or send them a wish.
 
-    It lists your contacts' birthdays with age and zodiac sign, the nearest first, and notifies you when someone celebrates a name day or a birthday, at a time you choose. It also has On this day with historic events, the moon phase, holidays for Greece and Cyprus with an Easter calculator, world days of the UN and UNESCO, and a search: type a name and see when it is celebrated.
+    Made for Greece and Cyprus, it now has the name day calendars and holidays of 24 countries, in 37 languages, for friends and contacts all over Europe. It tells you what each name means, and for ancient names who the figure was in myth or history.
 
-    Your contacts stay on your device. The app is free, with no purchases, and is part of the Chronos family.
+    It lists your contacts' birthdays with age and zodiac sign and notifies you when someone celebrates, and in advance if you like. It has a widget for the Home and Lock Screen, a month view, your own name days and favourite names, On this day, the moon phase, an Easter calculator, world days and Siri.
+
+    Your contacts stay on your device and the app works offline. It is free, with no purchases, and is part of the Chronos family.
   kind_el: Γιορτές και γενέθλια
   kind_en: Calendar & birthdays
   tagline_el: Μην ξεχάσεις ποτέ μια γιορτή.
@@ -389,30 +393,38 @@ list:
   status_en: Free on the App Store
   features_el:
     - 'Εορτολόγιο κάθε μέρας: όλα τα ονόματα που γιορτάζουν και οι άγιοι της ημέρας'
-    - 'Τι σημαίνει το όνομά σου: προέλευση και σημασία για πάνω από 600 ονόματα, με «Ανδρικό | Γυναικείο» (Ιωάννης και Ιωάννα)'
-    - Δείχνει ποιοι από τις επαφές σου γιορτάζουν σήμερα, με κουμπί για να τους πάρεις τηλέφωνο
+    - 'Εορτολόγια και αργίες 24 χωρών, σε 37 γλώσσες: Ελλάδα, Κύπρος και Ευρώπη, για φίλους και επαφές από το εξωτερικό'
+    - 'Τι σημαίνει το όνομά σου: προέλευση και σημασία για πάνω από 650 ελληνικά ονόματα και τις μορφές τους σε άλλες χώρες, με «Ανδρικό | Γυναικείο»'
+    - 'Αρχαία ονόματα: ποια ή ποιος ήταν στον μύθο ή στην ιστορία (Νεφέλη, Ιόλη, Καλυψώ, Αριστοτέλης…)'
+    - Δείχνει ποιοι από τις επαφές σου γιορτάζουν σήμερα, με κουμπί για τηλέφωνο και για ευχή
     - Γενέθλια επαφών, με ηλικία και ζώδιο, πρώτα οι πιο κοντινοί
-    - Ειδοποίηση «Σήμερα γιορτάζουν» για γιορτές και για γενέθλια, με ώρα της επιλογής σου και δεύτερη υπενθύμιση
-    - Ένδειξη πάνω στο εικονίδιο με το πόσοι γιορτάζουν ή έχουν γενέθλια σήμερα
+    - 'Widget «Σήμερα γιορτάζουν» για την αρχική οθόνη και την οθόνη κλειδώματος'
+    - Ειδοποίηση «Σήμερα γιορτάζουν» για γιορτές και γενέθλια, και 1, 2 ή 7 μέρες πριν αν θέλεις
+    - 'Οι γιορτές μου και αγαπημένα ονόματα: πρόσθεσε μια γιορτή που λείπει ή κράτα ένα όνομα με αστέρι'
+    - Μηνιαία προβολή με γιορτές, γενέθλια και αργίες
     - 'Σαν σήμερα: ιστορικά γεγονότα της ημέρας, φάση σελήνης και ζώδιο'
-    - Αργίες Ελλάδας και Κύπρου, και υπολογισμός του Πάσχα (Ορθόδοξο και Καθολικό)
+    - Αργίες και υπολογισμός του Πάσχα (Ορθόδοξο και Καθολικό)
     - Παγκόσμιες ημέρες του ΟΗΕ, της UNESCO και του ΠΟΥ, με αναζήτηση
-    - Γράφεις ένα όνομα και βλέπεις πότε γιορτάζει
-    - Οι επαφές σου μένουν στη συσκευή σου
+    - Γράφεις ένα όνομα, και σε Greeklish, και βλέπεις πότε γιορτάζει· και με τη Siri
+    - Οι επαφές σου μένουν στη συσκευή σου, και όλα δουλεύουν χωρίς δίκτυο
     - Εικονίδιο μπλε ή κόκκινο, φωτεινό ή σκούρο θέμα, και γλώσσα της εφαρμογής ανεξάρτητη από το iPhone
     - Δωρεάν, χωρίς αγορές
   features_en:
     - 'A name day calendar for every day: all the names celebrated and the saints of the day'
-    - 'What your name means: origin and meaning for over 600 names, with a male and female switch (Ioannis and Ioanna)'
-    - Shows which of your contacts celebrate today, with a button to call them
+    - 'Name days and holidays of 24 countries, in 37 languages: Greece, Cyprus and Europe, for friends and contacts abroad'
+    - 'What your name means: origin and meaning for over 650 Greek names and their forms in other countries, with a male and female switch'
+    - 'Ancient names: who the figure was in myth or history (Nefeli, Ioli, Calypso, Aristotle…)'
+    - Shows which of your contacts celebrate today, with a button to call them or send a wish
     - Contacts’ birthdays, with age and zodiac sign, the nearest first
-    - A “name days today” notification for name days and for birthdays, at a time you choose, with an optional second reminder
-    - A badge on the icon showing how many people celebrate or have a birthday today
+    - 'A “Name days today” widget for the Home Screen and the Lock Screen'
+    - A “name days today” notification for name days and birthdays, and 1, 2 or 7 days before if you like
+    - 'My name days and favourite names: add a name day that is missing or star a name'
+    - A month view with name days, birthdays and holidays
     - 'On this day: historic events, the moon phase and the zodiac sign'
-    - Holidays for Greece and Cyprus, and an Easter calculator (Orthodox and Catholic)
+    - Holidays and an Easter calculator (Orthodox and Catholic)
     - World days of the UN, UNESCO and the WHO, with search
-    - Type a name and see when it is celebrated
-    - Your contacts stay on your device
+    - Type a name, in Greek or Latin letters, and see when it is celebrated; also with Siri
+    - Your contacts stay on your device, and everything works offline
     - A blue or red icon, light or dark theme, and an app language separate from your iPhone’s
     - Free, with no purchases
   screenshots: []

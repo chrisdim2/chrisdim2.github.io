@@ -41,8 +41,8 @@ groups:
         en: 'Birthdays with age and zodiac sign'
       - src: /assets/screens/giortes/iphone/el/giortes-iphone-04-holidays.webp
         src_en: /assets/screens/giortes/iphone/en/giortes-iphone-04-holidays.webp
-        el: 'Αργίες Ελλάδας και Κύπρου, με υπολογισμό του Πάσχα'
-        en: 'Greek and Cypriot holidays, with an Easter calculator'
+        el: 'Αργίες της χώρας σου, με υπολογισμό του Πάσχα'
+        en: 'Your country’s holidays, with an Easter calculator'
       - src: /assets/screens/giortes/iphone/el/giortes-iphone-05-search.webp
         src_en: /assets/screens/giortes/iphone/en/giortes-iphone-05-search.webp
         el: 'Γράψε ένα όνομα και δες πότε γιορτάζει'
@@ -66,8 +66,8 @@ groups:
         en: 'Birthdays with age and zodiac sign'
       - src: /assets/screens/giortes/ipad/el/giortes-ipad-03-holidays.webp
         src_en: /assets/screens/giortes/ipad/en/giortes-ipad-03-holidays.webp
-        el: 'Αργίες Ελλάδας και Κύπρου, με υπολογισμό του Πάσχα'
-        en: 'Greek and Cypriot holidays, with an Easter calculator'
+        el: 'Αργίες της χώρας σου, με υπολογισμό του Πάσχα'
+        en: 'Your country’s holidays, with an Easter calculator'
       - src: /assets/screens/giortes/ipad/el/giortes-ipad-04-search.webp
         src_en: /assets/screens/giortes/ipad/en/giortes-ipad-04-search.webp
         el: 'Γράψε ένα όνομα και δες πότε γιορτάζει'

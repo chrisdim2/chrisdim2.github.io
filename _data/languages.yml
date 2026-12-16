@@ -32,3 +32,10 @@
 - { code: vi, name: Tiếng Việt }
 - { code: zh-Hans, name: 简体中文 }
 - { code: zh-Hant, name: 繁體中文 }
+# Γλώσσες που δεν έχουν όλες οι εφαρμογές (extra: true): μετρούν μόνο όπου τις γράφει το `languages` της εφαρμογής
+# (Γιορτές 2.1.3 έως 2.1.9). Οι εφαρμογές χωρίς `languages` βλέπουν μόνο τις παραπάνω.
+- { code: sr, name: Српски, extra: true }
+- { code: bg, name: Български, extra: true }
+- { code: lv, name: Latviešu, extra: true }
+- { code: lt, name: Lietuvių, extra: true }
+- { code: et, name: Eesti, extra: true }

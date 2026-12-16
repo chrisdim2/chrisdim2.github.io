@@ -240,7 +240,7 @@ layout: default
   {% endif %}
   {% unless store and store != "" or app.planned %}{% include notify.html app=app compact=true %}{% endunless %}
 
-  {% assign want = app.languages %}{% assign LL = site.data.languages %}{% if want %}{% assign LL = site.data.languages | where_exp: 'l', 'want contains l.code' %}{% endif %}
+  {% assign want = app.languages %}{% assign LL = site.data.languages | where_exp: 'l', 'l.extra != true' %}{% if want %}{% assign LL = site.data.languages | where_exp: 'l', 'want contains l.code' %}{% endif %}
   <section class="block">
     <h2>{{ L.languages_title }}</h2>
     <p>{{ L.languages_text | replace: '%n', LL.size }}</p>
