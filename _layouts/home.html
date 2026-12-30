@@ -60,6 +60,7 @@ layout: default
         {% assign store = app.appstore_url %}{% if store == "" and app.appstore_id and app.appstore_id != "" %}{% capture store %}https://apps.apple.com/app/id{{ app.appstore_id }}{% endcapture %}{% endif %}
         {% if store and store != "" %}
         <a class="btn btn-store" href="{{ store }}">{% include apple.svg %}{{ L.download }}</a>
+        {% if app.is_new %}<span class="app-status">{% if page.lang == 'el' %}Νέο{% else %}New{% endif %}</span>{% endif %}
         {% else %}
         <span class="app-status">{% if page.lang == 'el' %}{{ app.status_el }}{% else %}{{ app.status_en }}{% endif %}</span>
         {% endif %}

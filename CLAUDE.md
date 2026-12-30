@@ -114,7 +114,7 @@
 
 | # | Εφαρμογή | Υπότιτλος (EN) | Συσκευές | Κατάσταση |
 |---|---|---|---|---|
-| 1 | Chronos Ημερολόγιο (EN: **Chronos: Calendar & Weather**) | Calendar | iPhone, iPad, Mac, Watch | Δεκέμβριος (ναυαρχίδα) |
+| 1 | Chronos Ημερολόγιο (EN: **Chronos: Calendar & Weather**) | Calendar | iPhone, iPad, Mac, Watch | **στο App Store από 29/12/2026** (ναυαρχίδα) |
 | 2 | **Chronos Γιορτές** (EN: **Chronos Name Days**) | Calendar & birthdays | iPhone, iPad | δωρεάν, Νοέμβριος |
 | 3 | Apollo | Cloud Photo Gallery | iPhone, iPad, Mac | σε ανάπτυξη |
 | 4 | Iris | EXIFeditor | Mac | σε ανάπτυξη |
@@ -229,5 +229,5 @@
 - **TikTok** (26/11/2026): ο λογαριασμός δεν έχει ούτε ένα βίντεο. Πρόγραμμα και λεζάντες στο `_social/tiktok.md` (πρώτα τα έτοιμα κάθετα βίντεο `assets/video/*.mp4`, χωρίς ήχο· μετά τα Shorts του `shorts.yml`). Το ανέβασμα το κάνει ο χρήστης.
 - **Πληρωμένη δοκιμή Γιορτών στο Meta: ΕΓΚΡΙΘΗΚΕ** (απόφαση Χρήστου 26/11/2026, `_social/ads-giortes.md`, και στο `NamedaysApp/Marketing/ΠΛΑΝΟ_MARKETING.md` §8): 30 € για 4 έως 6/12 (Βαρβάρα, Σάββας, Νικόλαος), μόνο Ελλάδα και Κύπρος, μόνο iOS, ελληνική εικόνα `images/ad-giortes-el.jpg` και το `giortes-el.mp4`. Ξεκινά μόνο αφού οι Γιορτές φαίνονται στο App Store (περιμένει το DSA, βλ. πιο πάνω) και υπάρχει το provider token (`pt`) για τη μέτρηση· αν όχι ως 3/12, μεταφέρεται στα Χριστούγεννα. Ρύθμιση και πληρωμή στο Ads Manager από τον χρήστη. Απολογισμός 7 και 9/12 στον πίνακα του `ads-giortes.md`.
 - Εικόνες social χωρίς Playwright στο repo: `npm i playwright` σε φάκελο εκτός repo και `chromium.launch({channel: 'chrome'})` (Chrome του συστήματος), όπως έγινε 26/11.
-- Με την κυκλοφορία: ένδειξη «Νέο» για το Chronos στην αρχική.
+- **Chronos: κυκλοφόρησε (29/12/2026)**, έκδοση 2.4.128 για iPhone και iPad (`appstore_id: 6835335067`, `price: '0'` με `price_note_el/en` «Δωρεάν λήψη, με αγορές εντός εφαρμογής»). Στην αρχική έχει την ένδειξη «Νέο» (`is_new: true` στο `apps.yml`): να βγει μετά από μερικές εβδομάδες. Εκκρεμούν: Brevo (βήμα 3), και έλεγχος ότι η εγγενής έκδοση **Mac** φαίνεται στο App Store (30/12 η σελίδα έγραφε ακόμη «Designed for iPad» για Mac).
 - Προαιρετικά: `apple-app-site-association` για universal links.

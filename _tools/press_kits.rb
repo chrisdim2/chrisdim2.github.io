@@ -104,7 +104,8 @@ def readme(app, name, owner, langs, press_email)
   platforms = app["platforms"].map { |p| DEVICE[p] }.join(", ")
   price = lambda do |l|
     p = app["price"].to_s
-    if p.empty? then l == "el" ? "Θα ανακοινωθεί" : "To be announced"
+    if app["price_note_#{l}"] then app["price_note_#{l}"]
+    elsif p.empty? then l == "el" ? "Θα ανακοινωθεί" : "To be announced"
     elsif p == "0" then l == "el" ? "Δωρεάν" : "Free" # όπως η σελίδα Press (fact_price_free)
     else "#{p} €"
     end

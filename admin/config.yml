@@ -80,6 +80,9 @@ collections:
               - { name: appstore_url, label: Σύνδεσμος App Store, widget: string, required: false }
               - { name: appstore_id, label: Αριθμός App Store (Smart App Banner), widget: string, required: false }
               - { name: price, label: "Τιμή σε € (για το JSON-LD)", widget: string, required: false }
+              - { name: price_note_el, label: "Κείμενο τιμής στο Press (αντί για την τιμή)", widget: string, required: false }
+              - { name: price_note_en, label: "Price text on Press (EN)", widget: string, required: false }
+              - { name: is_new, label: "Ένδειξη «Νέο» στην αρχική", widget: boolean, required: false }
               - { name: ready, label: Έτοιμη (εμφανίζεται στο Press Kit), widget: boolean, default: false }
               - { name: schema_category, label: Κατηγορία schema.org, widget: string, required: false }
               - { name: description_el, label: Περιγραφή για Google (meta description), widget: text }

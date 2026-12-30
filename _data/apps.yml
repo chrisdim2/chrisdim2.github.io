@@ -1,6 +1,8 @@
 # appstore_url: σύνδεσμος App Store· αν μείνει κενός αλλά υπάρχει appstore_id, φτιάχνεται αυτόματα.
 # appstore_id: ο αριθμός της εφαρμογής στο App Store (π.χ. 6740000000)· ενεργοποιεί το Smart App Banner στο Safari.
 # price: τιμή σε ευρώ (π.χ. '4.99' ή '0')· μπαίνει στο JSON-LD μόνο όταν δεν είναι κενή.
+# price_note_el/en: προαιρετικό κείμενο αντί για την τιμή στο Press και στο README του press kit (π.χ. δωρεάν λήψη με αγορές).
+# is_new: true = ένδειξη «Νέο» / «New» στην αρχική, δίπλα στο κουμπί App Store (να βγαίνει μερικές εβδομάδες μετά την κυκλοφορία).
 # ready: true = η εφαρμογή είναι έτοιμη (εμφανίζεται στο Press Kit).
 # languages: προαιρετική λίστα κωδικών γλωσσών (π.χ. [el, en]) όταν η εφαρμογή δεν έχει ακριβώς τις 32 (Ευαγγέλιο 1.3)· κενό = όλες οι γλώσσες του _data/languages.yml χωρίς τις `extra`.
 # god_el/en: ενότητα «Η μορφή πίσω από το όνομα» (3 με 4 προτάσεις με δικά μας λόγια)· god_wiki_el/en: σύνδεσμος «Περισσότερα». Οι εφαρμογές της οικογένειας Chronos χωρίς god_* παραπέμπουν στη σελίδα του Chronos.
@@ -26,8 +28,11 @@ list:
   has_legal: true
   support_email: chronos@dimakis.app
   appstore_url: ''
-  appstore_id: ''
-  price: ''
+  appstore_id: '6835335067'
+  price: '0'
+  price_note_el: Δωρεάν λήψη, με αγορές εντός εφαρμογής
+  price_note_en: Free download, with in-app purchases
+  is_new: true
   ready: true
   schema_category: LifestyleApplication
   description_el: 'Ημερολόγιο για iPhone, iPad, Mac και Apple Watch με αντίστροφη μέτρηση, υπενθυμίσεις φαρμάκων, συντήρηση αυτοκινήτου και εφημερεύοντα φαρμακεία.'
@@ -54,8 +59,8 @@ list:
   god_en: 'Chronos is the personification of time in Greek mythology. In antiquity he was often identified with Cronus, the Titan who ruled in the Golden Age before Zeus, and that identification later gave us “Father Time” with his scythe. The two names sound almost the same, but the word chronos (“time”) is not thought to be related to the name Cronus. The app keeps your time: everything you need to remember, in the order it comes. The whole family of apps carries his name.'
   god_wiki_el: https://el.wikipedia.org/wiki/Χρόνος_(μυθολογία)
   god_wiki_en: https://en.wikipedia.org/wiki/Chronos
-  status_el: Έρχεται τον Δεκέμβριο
-  status_en: Coming in December
+  status_el: Στο App Store
+  status_en: On the App Store
   suite:
     title_el: 7 εφαρμογές σε 1
     title_en: 5 apps in 1
