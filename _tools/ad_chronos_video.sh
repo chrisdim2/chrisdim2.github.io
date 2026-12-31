@@ -26,3 +26,7 @@ for r in "3.3 5.2 1.5" "42.1 43.4 2.0" "88.5 89.5 3" "51.3 55.5 1" "57.8 58.8 3"
 done
 ffmpeg -v error -y -i assets/video/chronos-el.mp4 -i "$T/08-countdown.png" -i "$T/14-pharmacies.png" -filter_complex "$f${c}concat=n=$i:v=1,format=yuv420p[v]" \
   -map "[v]" -an -c:v libx264 -crf 20 -preset medium -movflags +faststart _social/video/ad-chronos-el.mp4
+# Εκδοχή 4:5 (1080×1350) για τη ροή του Facebook, όπου το 9:16 μπορεί να κοπεί πάνω και κάτω.
+ffmpeg -v error -y -i _social/video/ad-chronos-el.mp4 -filter_complex \
+  "[0:v]crop=1080:1800:0:90,split[a][b];[b]crop=8:1800:0:0,scale=1080:1350[bg];[a]scale=810:1350[fg];[bg][fg]overlay=135:0,setsar=1,format=yuv420p[v]" \
+  -map "[v]" -an -c:v libx264 -crf 20 -preset medium -movflags +faststart _social/video/ad-chronos-el-4x5.mp4
