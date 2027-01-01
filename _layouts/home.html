@@ -97,7 +97,7 @@ layout: default
       {% assign any_planned = false %}
       {% for app in family %}
       {% include app_i18n.html app=app %}
-      {% if app.planned %}{% assign any_planned = true %}{% endif %}
+      {% if app.planned and app.status_en == 'Planned' %}{% assign any_planned = true %}{% endif %}
       {% capture card %}<img src="{{ app.icon | relative_url }}" alt="" width="56" height="56" loading="lazy"><span class="family-name">{{ afull }}</span><span class="family-kind">{% if page.lang == 'el' %}{{ app.kind_el }}{% else %}{{ app.kind_en }}{% endif %}</span><span class="family-status">{% if page.lang == 'el' %}{{ app.status_el }}{% else %}{{ app.status_en }}{% endif %}</span>{% endcapture %}
       <li{% if app.planned %} class="is-planned"{% endif %}>{% if app.planned %}<span class="family-card">{{ card }}</span>{% else %}<a class="family-card" href="{{ base | append: app.slug | append: '/' | relative_url }}">{{ card }}</a>{% endif %}</li>
       {% endfor %}

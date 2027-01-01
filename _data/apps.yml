@@ -454,16 +454,16 @@ list:
   price: ''
   ready: false
   schema_category: BusinessApplication
-  description_el: 'Chronos Παραγγελίες: παραγγελιοληψία για πωλητές χονδρικής, για iPhone και iPad, σε σχεδιασμό, από το dimakis.'
-  description_en: 'Chronos Orders: order taking for wholesale sales reps, for iPhone and iPad, planned, by dimakis.'
+  description_el: 'Chronos Παραγγελίες: παραγγελιοληψία για πωλητές χονδρικής, για iPhone και iPad, σε ανάπτυξη, από το dimakis.'
+  description_en: 'Chronos Orders: order taking for wholesale sales reps, for iPhone and iPad, in development, by dimakis.'
   kind_el: Παραγγελιοληψία για πωλητές χονδρικής
   kind_en: Order taking for wholesale sales reps
   tagline_el: ''
   tagline_en: ''
   origin_el: Μέλος της οικογένειας Chronos.
   origin_en: Part of the Chronos family.
-  status_el: Σε σχεδιασμό
-  status_en: Planned
+  status_el: Σε ανάπτυξη
+  status_en: In development
   features_el: []
   features_en: []
   screenshots: []

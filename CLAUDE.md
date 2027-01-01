@@ -120,10 +120,10 @@
 | 4 | Iris | EXIFeditor | Mac | σε ανάπτυξη |
 | 5 | Argus | PDF & Doc Scanner | iPhone, iPad (όχι Mac, απόφαση 21/10) | σε ανάπτυξη |
 | 6 | Athena | Notes & Notebooks | iPhone, iPad, Mac, Watch | σε ανάπτυξη |
-| 7 | **Chronos Παραγγελίες** (EN: **Chronos Orders**) | Order taking for wholesale sales reps (Παραγγελιοληψία για πωλητές χονδρικής) | iPhone, iPad | **σε σχεδιασμό** στο site (planned) |
+| 7 | **Chronos Παραγγελίες** (EN: **Chronos Orders**) | Order taking for wholesale sales reps (Παραγγελιοληψία για πωλητές χονδρικής) | iPhone, iPad | **σε ανάπτυξη** (με `planned: true`, μόνο κάρτα) |
 
 - **Chronos Roster, Fleet και Hospitality αφαιρέθηκαν από το site (απόφαση 2/1/2027):** δεν έχουν φτιαχτεί. Σβήστηκαν σελίδες, `apps.yml`, εικονίδια, λογότυπα και og· υπάρχουν στο git ιστορικό, και οι φάκελοι `~/Developer/{RosterApp,FleetApp,HospitalityApp}` και `~/Developer/Logos/logos/{roster,fleet,hospitality}` μένουν. Αν ξαναμπεί κάποια, θα είναι νέα απόφαση.
-- Στη θέση τους μπήκε το **Chronos Orders / Chronos Παραγγελίες** (slug `orders`, `~/Developer/OrdersApp`, ονόματα και χρώματα από το `ΠΛΑΝΟ.md` §2 εκεί) με `planned: true`: **μόνο κάρτα** στην οικογένεια, χωρίς σελίδα, λογότυπο, og ή νομικά στο site ακόμα.
+- Στη θέση τους μπήκε το **Chronos Orders / Chronos Παραγγελίες** (slug `orders`, `~/Developer/OrdersApp`, ονόματα και χρώματα από το `ΠΛΑΝΟ.md` §2 εκεί) με `planned: true`: **μόνο κάρτα** στην οικογένεια, χωρίς σελίδα, λογότυπο, og ή νομικά στο site ακόμα. Η κάρτα γράφει **«Σε ανάπτυξη» / «In development»** (εντολή Χρήστου 2/1/2027), όχι «Σε σχεδιασμό». Η σημείωση «…είναι ιδέες…» βγαίνει μόνο όταν υπάρχει κάρτα με `status_en: Planned`.
 - Το **ΔΙΟΝΥΣΟΣ δεν υπάρχει πια**· η εφαρμογή «Γιορτές» είναι το **Chronos Γιορτές**.
 - Γιορτές: φτιάχνεται από έτοιμο κομμάτι του Chronos, **δωρεάν τον Νοέμβριο** ως δοκιμή πριν το Chronos (Δεκέμβριος· αλλαγή μηνών 16/11/2026, `status_el/en` στο `apps.yml`). Έχει και γενέθλια, άρα ο τίτλος δεν είναι «Name Day» (και ποτέ «Names Day»). Φάκελος `~/Developer/NamedaysApp`.
 - Ελληνικά: «Chronos Γιορτές» (η λέξη «Γιορτές» μένει για την αναζήτηση στο App Store). Αγγλικά: «Chronos Name Days» (16/11/2026: το «Chronos Celebrations» απορρίφθηκε στο App Store Connect ως ήδη σε χρήση· αγγλικός υπότιτλος «Calendar & birthdays»). Στο `apps.yml` τα αγγλικά είναι τα προαιρετικά `title_en`, `full_name_en`, `logo_en`, `logo_size_en`, `og_image_en` (και στο `admin/config.yml`). Το `_includes/app_i18n.html` διαλέγει όνομα και λογότυπο ανά γλώσσα.
