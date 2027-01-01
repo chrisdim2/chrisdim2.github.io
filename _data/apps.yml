@@ -433,107 +433,33 @@ list:
     - A blue or red icon, light or dark theme, and an app language separate from your iPhone’s
     - Free, with no purchases
   screenshots: []
-- slug: roster
+- slug: orders
   family: chronos
   planned: true
-  title: Roster
-  full_name: Chronos Roster
-  greek: ΒΑΡΔΙΕΣ
-  icon: /assets/icons/roster.png
+  title: Παραγγελίες
+  title_en: Orders
+  full_name: Chronos Παραγγελίες
+  full_name_en: Chronos Orders
+  greek: ΠΑΡΑΓΓΕΛΙΕΣ
+  icon: /assets/icons/orders.png
   theme: light
-  tint: '#EFE9FB'
-  accent: '#6D28D9'
-  logo: /assets/logos/roster-lockup.svg
-  logo_size: [662, 141]
-  emblem: /assets/logos/roster-emblem.svg
-  og_image: /assets/og/roster.jpg
+  tint: '#F7EFDC'
+  accent: '#8A6100'
   order: 7
-  platforms: [iphone, ipad, mac, web]
+  platforms: [iphone, ipad]
   has_legal: false
-  support_email: roster@dimakis.app
+  support_email: orders@dimakis.app
   appstore_url: ''
   appstore_id: ''
   price: ''
   ready: false
   schema_category: BusinessApplication
-  description_el: 'Chronos Roster: διαχείριση προσωπικού και βαρδιών για iPhone, iPad, Mac και Web, σε σχεδιασμό, από το dimakis.'
-  description_en: 'Chronos Roster: staff and shift management for iPhone, iPad, Mac and Web, planned, by dimakis.'
-  kind_el: Διαχείριση προσωπικού και βαρδιών
-  kind_en: Staff & shift management
-  tagline_el: Οι βάρδιες, στη θέση τους.
-  tagline_en: Every shift in its place.
-  origin_el: Μέλος της οικογένειας Chronos.
-  origin_en: Part of the Chronos family.
-  status_el: Σε σχεδιασμό
-  status_en: Planned
-  features_el: []
-  features_en: []
-  screenshots: []
-- slug: fleet
-  family: chronos
-  planned: true
-  title: Fleet
-  full_name: Chronos Fleet
-  greek: ΣΤΟΛΟΣ
-  icon: /assets/icons/fleet.png
-  theme: light
-  tint: '#E6F2EA'
-  accent: '#15803D'
-  logo: /assets/logos/fleet-lockup.svg
-  logo_size: [683, 141]
-  emblem: /assets/logos/fleet-emblem.svg
-  og_image: /assets/og/fleet.jpg
-  order: 8
-  platforms: [iphone, ipad, mac, web]
-  has_legal: false
-  support_email: fleet@dimakis.app
-  appstore_url: ''
-  appstore_id: ''
-  price: ''
-  ready: false
-  schema_category: BusinessApplication
-  description_el: 'Chronos Fleet: διαχείριση στόλου οχημάτων για iPhone, iPad, Mac και Web, σε σχεδιασμό, από το dimakis.'
-  description_en: 'Chronos Fleet: vehicle fleet management for iPhone, iPad, Mac and Web, planned, by dimakis.'
-  kind_el: Διαχείριση στόλου οχημάτων
-  kind_en: Vehicle fleet management
-  tagline_el: Ο στόλος σου, υπό έλεγχο.
-  tagline_en: Your fleet, under control.
-  origin_el: Μέλος της οικογένειας Chronos.
-  origin_en: Part of the Chronos family.
-  status_el: Σε σχεδιασμό
-  status_en: Planned
-  features_el: []
-  features_en: []
-  screenshots: []
-- slug: hospitality
-  family: chronos
-  planned: true
-  title: Hospitality
-  full_name: Chronos Hospitality
-  greek: ΦΙΛΟΞΕΝΙΑ
-  icon: /assets/icons/hospitality.png
-  theme: light
-  tint: '#E4F1F5'
-  accent: '#0E7490'
-  logo: /assets/logos/hospitality-lockup.svg
-  logo_size: [662, 141]
-  emblem: /assets/logos/hospitality-emblem.svg
-  og_image: /assets/og/hospitality.jpg
-  order: 9
-  platforms: [iphone, ipad, mac, web]
-  has_legal: false
-  support_email: hospitality@dimakis.app
-  appstore_url: ''
-  appstore_id: ''
-  price: ''
-  ready: false
-  schema_category: BusinessApplication
-  description_el: 'Chronos Hospitality: διαχείριση καταλυμάτων και κρατήσεων για iPhone, iPad, Mac και Web, σε σχεδιασμό, από το dimakis.'
-  description_en: 'Chronos Hospitality: stays and bookings management for iPhone, iPad, Mac and Web, planned, by dimakis.'
-  kind_el: Διαχείριση καταλυμάτων και κρατήσεων
-  kind_en: Stays & bookings management
-  tagline_el: Καταλύματα και κρατήσεις, χωρίς μπέρδεμα.
-  tagline_en: Stays and bookings, without the mix-ups.
+  description_el: 'Chronos Παραγγελίες: παραγγελιοληψία για πωλητές χονδρικής, για iPhone και iPad, σε σχεδιασμό, από το dimakis.'
+  description_en: 'Chronos Orders: order taking for wholesale sales reps, for iPhone and iPad, planned, by dimakis.'
+  kind_el: Παραγγελιοληψία για πωλητές χονδρικής
+  kind_en: Order taking for wholesale sales reps
+  tagline_el: ''
+  tagline_en: ''
   origin_el: Μέλος της οικογένειας Chronos.
   origin_en: Part of the Chronos family.
   status_el: Σε σχεδιασμό
